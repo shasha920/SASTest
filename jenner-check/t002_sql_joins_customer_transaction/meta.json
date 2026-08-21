@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_sql_joins_customer_transaction",
+  "source_file": "AdvancedSASTest.sas",
+  "source_blob_sha": "33d8d22125780d0e5321bd77456deebf8a712f71",
+  "source_commit": "1d48ba2f61c5aa0223900ae86c83c8c439609960",
+  "notes": "Exercises 1-3 (inner/left/full PROC SQL join of Customer x Transaction). Renamed the shared output table `x` to x_inner/x_left/x_full and added a PROC PRINT after each join so all three results are visible in one run (original script overwrote the same `x` table three times with no PRINT). Logic and datalines otherwise unchanged. exit_code=1 with a WARNING on duplicate `id` column from SELECT * \u2014 correct, documented PROC SQL join behavior, not an edit."
+}

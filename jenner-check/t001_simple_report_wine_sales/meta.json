@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_simple_report_wine_sales",
+  "source_file": "Simple Report.sas",
+  "source_blob_sha": "d68e14641a75f05236f1e42afd6ad1dc26542bd8",
+  "source_commit": "1d48ba2f61c5aa0223900ae86c83c8c439609960",
+  "notes": "Verbatim copy of Simple Report.sas. Self-contained inline DATALINES (24-row wine sales table); no edits needed beyond the shared autoexec obs cap. Exercises PROC PRINT, PROC SORT, PROC REPORT (group/across/break), PROC MEANS."
+}

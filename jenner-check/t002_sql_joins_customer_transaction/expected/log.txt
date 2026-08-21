@@ -1,0 +1,49 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA Customer
+
+NOTE: Processing inline DATALINES (3 lines)
+
+NOTE: Read 3 rows from DATALINES.
+NOTE: Wrote Customer (3 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=Customer
+
+NOTE: PROC PRINT completed: 3 observations printed, 2 variables
+NOTE: DATA Transaction
+
+NOTE: Processing inline DATALINES (3 lines)
+
+NOTE: Read 3 rows from DATALINES.
+NOTE: Wrote Transaction (3 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=Transaction
+
+NOTE: PROC PRINT completed: 3 observations printed, 2 variables
+NOTE: PROC SQL 
+
+WARNING: Variable id already exists on file WORK.X_INNER.
+NOTE: Table x_inner created.
+NOTE: PROC SQL statement used.
+NOTE: PROC PRINT data=x_inner
+
+NOTE: PROC PRINT completed: 1 observations printed, 3 variables
+NOTE: PROC SQL 
+
+WARNING: Variable id already exists on file WORK.X_LEFT.
+NOTE: Table x_left created.
+NOTE: PROC SQL statement used.
+NOTE: PROC PRINT data=x_left
+
+NOTE: PROC PRINT completed: 3 observations printed, 3 variables
+NOTE: PROC SQL 
+
+WARNING: Variable id already exists on file WORK.X_FULL.
+NOTE: Table x_full created.
+NOTE: PROC SQL statement used.
+NOTE: PROC PRINT data=x_full
+
+NOTE: PROC PRINT completed: 5 observations printed, 3 variables

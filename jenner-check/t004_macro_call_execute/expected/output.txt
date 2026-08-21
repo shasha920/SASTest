@@ -1,0 +1,42 @@
+                                                        feedback
+
+  Obs  customer  score                    comment
+    1  A             3  The is no parking
+    2  A             5  The food is expensive
+    3  B             .  I like the food
+    4  C             5  It tastes good
+    5  C             .
+    6  C             3  I like the drink
+    7  D             4  The dessert is tasty
+    8  C             2  I don't like the services
+
+                                                        feedback
+
+                                                        feedback
+
+
+  Obs  customer  score                comment
+    1  A             3  The is no parking
+    2  A             5  The food is expensive
+
+                                                        feedback
+
+
+  Obs  customer  score          comment
+    3  B             .  I like the food
+
+                                                        feedback
+
+
+  Obs  customer  score                    comment
+    4  C             5  It tastes good
+    5  C             .
+    6  C             3  I like the drink
+    8  C             2  I don't like the services
+
+                                                        feedback
+
+
+  Obs  customer  score               comment
+    7  D             4  The dessert is tasty
+

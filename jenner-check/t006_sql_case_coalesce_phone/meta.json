@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_sql_case_coalesce_phone",
+  "source_file": "AdvancedSASTest.sas",
+  "source_blob_sha": "33d8d22125780d0e5321bd77456deebf8a712f71",
+  "source_commit": "1d48ba2f61c5aa0223900ae86c83c8c439609960",
+  "notes": "Exercise 8 verbatim (PROC SQL CASE WHEN to pick Landline vs Mobile as `phone`). Self-contained inline DATALINES; no edits."
+}

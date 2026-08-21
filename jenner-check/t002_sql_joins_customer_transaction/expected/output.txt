@@ -1,0 +1,41 @@
+                                                        Customer
+
+  Obs  ID   Product
+    1  A   Checking
+    2  B   Credit
+    3  D   Saving
+
+                                                      Transaction
+
+  Obs  ID  Amount
+    1  B      100
+    2  C      200
+    3  C      300
+
+                                                      Transaction
+
+                                                       Inner Join
+
+  Obs  id  product  amount
+    1  B   Credit      100
+
+                                                       Inner Join
+
+                                                       Left Join
+
+  Obs  id   product  amount
+    1  B   Credit       100
+    2  A   Checking       .
+    3  D   Saving         .
+
+                                                       Left Join
+
+                                                       Full Join
+
+  Obs  id   product  amount
+    1  B   Credit       100
+    2  A   Checking       .
+    3  D   Saving         .
+    4                   200
+    5                   300
+

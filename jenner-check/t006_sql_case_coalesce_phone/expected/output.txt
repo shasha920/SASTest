@@ -1,0 +1,7 @@
+                                                    customer's phone
+
+  Obs  custid       phone
+    1       1  9800232356
+    2       2  8900230356
+    3       3  9743231250
+

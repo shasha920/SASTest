@@ -1,0 +1,24 @@
+{
+  "_captured_at": "2026-08-21T04:47:52Z",
+  "_captured_run_id": "r_006194b86a144c0fb8705bc5f85865aa",
+  "status": "ok",
+  "exit_code": 1,
+  "log_contains": [
+    "NOTE: Option OBS changed to 100.",
+    "NOTE: DATA Customer",
+    "NOTE: Processing inline DATALINES (3 lines)",
+    "NOTE: Read 3 rows from DATALINES.",
+    "NOTE: Wrote Customer (3 rows, 2 columns)."
+  ],
+  "log_does_not_contain": [
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": [
+      "Variable id already exists on file WORK.X_INNER.",
+      "Variable id already exists on file WORK.X_LEFT.",
+      "Variable id already exists on file WORK.X_FULL."
+    ]
+  }
+}
