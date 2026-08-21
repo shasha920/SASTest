@@ -1,0 +1,7 @@
+                                                          Avg
+
+  Obs  ID  _FREQ_  Average_Checking  Average_Saving
+    1  A        3               150              20
+    2  B        2               250              25
+    3  C        1                 .               .
+

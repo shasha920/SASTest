@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-08-21T04:47:52Z",
+  "_captured_run_id": "r_afbab79d13a247ea870d538e88fb3a9e",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Option OBS changed to 100.",
+    "NOTE: DATA mnthly_sales",
+    "NOTE: Processing inline DATALINES (24 lines)",
+    "NOTE: Read 24 rows from DATALINES.",
+    "NOTE: Wrote mnthly_sales (24 rows, 4 columns)."
+  ],
+  "log_does_not_contain": [
+    "[JENNER-ERROR",
+    "ERROR:"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

@@ -1,0 +1,173 @@
+                                                        Raw Data
+
+  Obs    zip    cty         var   sales
+    1  52423  Scott  Merlot         186
+    2  52423  Scott  Merlot         145
+    3  52423  Scott  Chardonnay  178.06
+    4  52388  Scott  Chardonnay   35.09
+    5  52423  Scott  Zinfandel    56.09
+    6  52388  Scott  Zinfandel       58
+    7  52423  Scott  Merlot          45
+    8  52200  Adams  Merlot          88
+    9  52388  Scott  Merlot          88
+   10  52200  Adams  Chardonnay      78
+   11  52388  Scott  Chardonnay     166
+   12  52200  Adams  Zinfandel       56
+   13  52388  Scott  Zinfandel       45
+   14  52200  Adams  Chardonnay   77.01
+   15  52200  Adams  Merlot          50
+   16  52199  Adams  Merlot          49
+   17  52200  Adams  Chardonnay      55
+   18  52199  Adams  Chardonnay      56
+   19  52200  Adams  Zinfandel       78
+   20  52199  Adams  Zinfandel       79
+   21  52200  Adams  Chardonnay      90
+   22  52199  Adams  Merlot          34
+   23  52199  Adams  Chardonnay     119
+   24  52199  Adams  Zinfandel      200
+
+                                                     Simple Report
+
+  Obs    cty    zip         var   sales
+    1  Scott  52423  Merlot         186
+    2  Scott  52423  Merlot         145
+    3  Scott  52423  Chardonnay  178.06
+    4  Scott  52388  Chardonnay   35.09
+    5  Scott  52423  Zinfandel    56.09
+    6  Scott  52388  Zinfandel       58
+    7  Scott  52423  Merlot          45
+    8  Adams  52200  Merlot          88
+    9  Scott  52388  Merlot          88
+   10  Adams  52200  Chardonnay      78
+   11  Scott  52388  Chardonnay     166
+   12  Adams  52200  Zinfandel       56
+   13  Scott  52388  Zinfandel       45
+   14  Adams  52200  Chardonnay   77.01
+   15  Adams  52200  Merlot          50
+   16  Adams  52199  Merlot          49
+   17  Adams  52200  Chardonnay      55
+   18  Adams  52199  Chardonnay      56
+   19  Adams  52200  Zinfandel       78
+   20  Adams  52199  Zinfandel       79
+   21  Adams  52200  Chardonnay      90
+   22  Adams  52199  Merlot          34
+   23  Adams  52199  Chardonnay     119
+   24  Adams  52199  Zinfandel      200
+
+                                                     Simple Report
+
+  Obs  County_Name    zip         var  sales
+    1  Adams        52199  Merlot         34
+    2  Scott        52388  Chardonnay     35
+    3  Scott        52423  Merlot         45
+    4  Scott        52388  Zinfandel      45
+    5  Adams        52199  Merlot         49
+    6  Adams        52200  Merlot         50
+    7  Adams        52200  Chardonnay     55
+    8  Adams        52200  Zinfandel      56
+    9  Adams        52199  Chardonnay     56
+   10  Scott        52423  Zinfandel      56
+   11  Scott        52388  Zinfandel      58
+   12  Adams        52200  Chardonnay     77
+   13  Adams        52200  Chardonnay     78
+   14  Adams        52200  Zinfandel      78
+   15  Adams        52199  Zinfandel      79
+   16  Adams        52200  Merlot         88
+   17  Scott        52388  Merlot         88
+   18  Adams        52200  Chardonnay     90
+   19  Adams        52199  Chardonnay    119
+   20  Scott        52423  Merlot        145
+   21  Scott        52388  Chardonnay    166
+   22  Scott        52423  Chardonnay    178
+   23  Scott        52423  Merlot        186
+   24  Adams        52199  Zinfandel     200
+
+                                                     Simple Report
+
+  Obs    cty    zip         var   sales
+    1  Scott  52423  Merlot         186
+    2  Scott  52423  Merlot         145
+    3  Scott  52423  Chardonnay  178.06
+    4  Scott  52388  Chardonnay   35.09
+    5  Scott  52423  Zinfandel    56.09
+    6  Scott  52388  Zinfandel       58
+    7  Scott  52423  Merlot          45
+    8  Adams  52200  Merlot          88
+    9  Scott  52388  Merlot          88
+   10  Adams  52200  Chardonnay      78
+   11  Scott  52388  Chardonnay     166
+   12  Adams  52200  Zinfandel       56
+   13  Scott  52388  Zinfandel       45
+   14  Adams  52200  Chardonnay   77.01
+   15  Adams  52200  Merlot          50
+   16  Adams  52199  Merlot          49
+   17  Adams  52200  Chardonnay      55
+   18  Adams  52199  Chardonnay      56
+   19  Adams  52200  Zinfandel       78
+   20  Adams  52199  Zinfandel       79
+   21  Adams  52200  Chardonnay      90
+   22  Adams  52199  Merlot          34
+   23  Adams  52199  Chardonnay     119
+   24  Adams  52199  Zinfandel      200
+
+                                                  Grouped Report (cty)
+
+                                     County    Zip Code  Variety     Monthly Sales
+                                     Adams     52199     Zinfandel             279
+                                                         Merlot                 83
+                                                         Chardonnay            175
+                                               52200     Zinfandel             134
+                                                         Merlot                138
+                                                         Chardonnay         300.01
+                                     Scott     52388     Zinfandel             103
+                                                         Merlot                 88
+                                                         Chardonnay         201.09
+                                               52423     Zinfandel           56.09
+                                                         Merlot                376
+                                                         Chardonnay         178.06
+                                                  Grouped Report (cty)
+
+                                                  The MEANS Procedure
+
+                                       Analysis Variable : sales Monthly Sales
+
+                                                             N
+                       County    Zip Code    Variety       Obs             Mean              Sum
+                       -------------------------------------------------------------------------
+                       Adams     52199       Chardonnay      2       87.5000000      175.0000000
+
+                                             Merlot          2       41.5000000       83.0000000
+
+                                             Zinfandel       2      139.5000000      279.0000000
+
+                                 52200       Chardonnay      4       75.0025000      300.0100000
+
+                                             Merlot          2       69.0000000      138.0000000
+
+                                             Zinfandel       2       67.0000000      134.0000000
+
+                       Scott     52388       Chardonnay      2      100.5450000      201.0900000
+
+                                             Merlot          1       88.0000000       88.0000000
+
+                                             Zinfandel       2       51.5000000      103.0000000
+
+                                 52423       Chardonnay      1      178.0600000      178.0600000
+
+                                             Merlot          3      125.3333333      376.0000000
+
+                                             Zinfandel       1       56.0900000       56.0900000
+                       -------------------------------------------------------------------------
+
+                                                  Grouped Report (cty)
+
+                                                               - Grape Variety -       
+                                                        Zinfandel   Merlot   Chardonnay
+                                 County
+                                 Name         Zip Code    Revenue   Revenue     Revenue
+                                 Adams        52199           279        83         175
+                                              52200           134       138         300
+                                 Adams                                  1E3
+                                 Scott        52388           103        88         201
+                                              52423            56       376         178
+                                 Scott                                  1E3

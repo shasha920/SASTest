@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_data_step_retain_logic",
+  "source_file": "AdvancedSASTest.sas",
+  "source_blob_sha": "33d8d22125780d0e5321bd77456deebf8a712f71",
+  "source_commit": "1d48ba2f61c5aa0223900ae86c83c8c439609960",
+  "notes": "Exercises 6-7 verbatim (RETAIN-based sequential scan to find a customer whose score of 5 is immediately followed by a missing score; INDEX()-based scan to find a customer who mentioned both 'parking' and 'expensive'). Self-contained inline DATALINES; no edits. Output correctly identifies customer C (ex.6) and A (ex.7), matching the script's own stated expected answers."
+}

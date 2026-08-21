@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_means_avg_by_id",
+  "source_file": "AdvancedSASTest.sas",
+  "source_blob_sha": "33d8d22125780d0e5321bd77456deebf8a712f71",
+  "source_commit": "1d48ba2f61c5aa0223900ae86c83c8c439609960",
+  "notes": "Exercise 4 verbatim (PROC MEANS NWAY with CLASS/OUTPUT producing per-ID averages). Self-contained inline DATALINES; no edits."
+}
